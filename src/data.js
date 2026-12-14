@@ -21,7 +21,7 @@ export const profile = {
   leetcode: 'https://leetcode.com/u/MaiAtulHoon/',
   leetcodeHandle: 'MaiAtulHoon',
   linkedin: 'https://www.linkedin.com/in/atul-lilhare-27478b149',
-  resume: 'https://drive.google.com/file/d/1JxBWEnywg3wXDI4PtZRE9Q0UWDAjWB-I/view?usp=drive_link',
+  resume: 'https://drive.google.com/file/d/1JxBWEnywg3wXDI4PtZRE9Q0UWDAjWB-I/view?usp=sharing',
   email: '442atulilhare@gmail.com',
   timezone: 'Asia/Kolkata',
   tzLabel: 'IST',
